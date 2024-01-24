@@ -1,0 +1,1 @@
+This is a decompilation of SONIC & KNUCKLES COLLECTION. I'm trying to fully decompile this game. If you want to help me, go on! I appreciate any help!
